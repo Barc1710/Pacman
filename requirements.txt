@@ -1,0 +1,12 @@
+scipy==1.16.2
+numpy==2.2.6
+matplotlib==3.10.7
+pandas==2.3.3
+scikit-learn==1.7.2
+keras==3.11.3
+tensorboard==2.20.0
+tensorboard-data-server==0.7.2
+tensorflow==2.20.0
+tensorflow_cpu==2.20.0
+scikeras==0.13.0
+xgboost==3.1.1
